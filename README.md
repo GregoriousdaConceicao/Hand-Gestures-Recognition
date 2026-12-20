@@ -1,10 +1,6 @@
 # Hand-Gestures-Recognition
 Utilizasaun library hanesan mediapipe hodi detekta liman no gtts hodi koalia nia signifikadu. Prototype simples ida neebe inspira husi ASL recognition.
 
-# Rekoñesimentu Jestura Liman neebe hasai Lian
-
-Programa Python ne'ebe uza webcam atu rekoñese jestura liman, hatudu mensajen iha ekran, no toka lian.
-
 Programa ne'e uza **MediaPipe** atu detekta liman, **OpenCV** ba kamera, **gTTS** atu kria lian, no **pygame** atu toka lian.
 
 ---
